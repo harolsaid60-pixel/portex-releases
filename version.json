@@ -1,8 +1,8 @@
 {
-  "version": "1.0.94",
-  "build": 94,
-  "url": "https://github.com/harolsaid60-pixel/portex-releases/releases/download/v1.0.94/Portex_Setup_1.0.94.exe",
-  "sha256": "001913b032c13893cb4f00e7f808e3b070a81c627e90a2a07da07474ec8358cf",
-  "notas": "Al dar salida a un visitante se ve su ficha con foto y todos los datos.",
+  "version": "1.0.95",
+  "build": 95,
+  "url": "https://github.com/harolsaid60-pixel/portex-releases/releases/download/v1.0.95/Portex_Setup_1.0.95.exe",
+  "sha256": "d727410b9cf77097b6be5156e5da16949796aa35da4f73aa2902db8fd179adb5",
+  "notas": "La ficha de salida muestra la foto del visitante frecuente.",
   "obligatoria": false
 }
