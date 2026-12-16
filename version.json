@@ -1,8 +1,8 @@
 {
-  "version": "1.0.96",
-  "build": 96,
-  "url": "https://github.com/harolsaid60-pixel/portex-releases/releases/download/v1.0.96/Portex_Setup_1.0.96.exe",
-  "sha256": "dbb91a06f12bdba4740cc7a11267ea3dd2d905088fb800c4bf9c975a3e731f3e",
-  "notas": "Informe de gestion con el formato nuevo y buscador de puestos.",
+  "version": "1.0.97",
+  "build": 97,
+  "url": "https://github.com/harolsaid60-pixel/portex-releases/releases/download/v1.0.97/Portex_Setup_1.0.97.exe",
+  "sha256": "3d74a5622e90a7095d188b8ebf6ffe8816581469db552cf6474501fd4c1d2280",
+  "notas": "Informe de gestion con el formato nuevo; sellos del mismo tamano.",
   "obligatoria": false
 }
