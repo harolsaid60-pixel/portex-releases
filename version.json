@@ -1,8 +1,8 @@
 {
-  "version": "1.0.97",
-  "build": 97,
-  "url": "https://github.com/harolsaid60-pixel/portex-releases/releases/download/v1.0.97/Portex_Setup_1.0.97.exe",
-  "sha256": "3d74a5622e90a7095d188b8ebf6ffe8816581469db552cf6474501fd4c1d2280",
-  "notas": "Informe de gestion con el formato nuevo; sellos del mismo tamano.",
+  "version": "1.0.98",
+  "build": 98,
+  "url": "https://github.com/harolsaid60-pixel/portex-releases/releases/download/v1.0.98/Portex_Setup_1.0.98.exe",
+  "sha256": "0c1eb0dc4c9082d895c93709538561a5835531cfb2313af03ff42dbe3d5f50fc",
+  "notas": "Una sola ventana de Portex por equipo y destinos o apartamentos largos.",
   "obligatoria": false
 }
